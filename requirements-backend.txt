@@ -1,0 +1,9 @@
+# Backend-only dependencies for deployment (no Streamlit — the React frontend
+# is the production UI, so we keep the server image small and fast to build).
+google-generativeai>=0.7
+PyMuPDF>=1.24
+python-dotenv>=1.0
+numpy>=1.24
+fastapi>=0.104
+uvicorn[standard]>=0.24
+python-multipart>=0.0.9

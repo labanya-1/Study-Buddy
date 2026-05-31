@@ -1,0 +1,37 @@
+# Secrets — never commit your real key
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Node / frontend build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Local env overrides
+.env.local
+.env.production
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Code Runner scratch files
+tempCodeRunnerFile.py
+
+# SQLite database (uploaded docs + embeddings)
+assistant.db
+assistant.db-*

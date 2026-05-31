@@ -1,0 +1,18 @@
+# Render.com deployment for the FastAPI backend.
+# Render reads this file automatically ("Blueprint"). It builds with pip and
+# starts uvicorn bound to the port Render injects via $PORT.
+#
+# After connecting the repo on render.com, set the secret in the dashboard:
+#   GEMINI_API_KEY = <your key>   (do NOT commit it)
+services:
+  - type: web
+    name: research-assistant-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-backend.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: "3.11.9"
