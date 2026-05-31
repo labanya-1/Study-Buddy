@@ -35,3 +35,8 @@ tempCodeRunnerFile.py
 # SQLite database (uploaded docs + embeddings)
 assistant.db
 assistant.db-*
+
+# server logs
+*.log
+backend_run.log
+frontend_run.log
