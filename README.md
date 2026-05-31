@@ -14,7 +14,6 @@ Built as a modern **React + FastAPI** app over a Gemini-powered RAG pipeline.
 - 📄 **Smart understanding** — summary, key points, key concepts, "explain simply"
 - 💬 **Chat with citations** — answers use **only** your documents and cite the
   source as `(paper.pdf, Page 5)`
-- ⚖️ **Compare papers** — auto-generated comparison tables across 2–5 papers
 - 📝 **Quiz & interview generator** — MCQs (interactive), short, viva, interview
 - 📚 **Study notes** — one-page notes, exam notes, and flip-able flashcards
 - 🧠 **Challenge Me** — the assistant quizzes you and grades your answers
